@@ -1,0 +1,81 @@
+/* You can add global styles to this file, and also import other style files */
+
+/* Global Styles from Day2 */
+.pagebg {
+    background-color: rgb(74, 105, 184);
+    min-height: 100vh;
+    color: #fff;
+}
+
+.bg-whitesmoke {
+    background-color: whitesmoke;
+}
+
+header {
+    font-family: 'Helvetica Neue', sans-serif;
+    text-align: center;
+    padding: 20px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    gap: 20px;
+}
+
+.grid-item {
+    border-radius: 20px;
+    background-color: rgb(32, 65, 147);
+    margin: 50px;
+    padding: 50px;
+    text-align: center;
+    box-shadow: black 0px 0px 10px;
+}
+
+label {
+    font-size: 20px;
+    justify-content: left;
+    font-family: 'serif';
+    color: white;
+}
+
+.contactbg {
+    background-color: rgb(255, 255, 255);
+    padding: 50px;
+    box-shadow: black 0px 0px 10px;
+}
+
+.custom-card-style {
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.custom-card-style:hover {
+    transform: translateY(-5px);
+}
+
+.text-primary {
+    color: #004c99 !important;
+}
+
+.image-size {
+    width: 500px;
+    height: 500px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    align-content: center;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .grid-item {
+        margin: 20px;
+        padding: 30px;
+    }
+}

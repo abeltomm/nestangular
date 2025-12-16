@@ -1,0 +1,71 @@
+/* Contact Page Styles */
+
+header {
+    font-family: 'Helvetica Neue', sans-serif;
+    text-align: center;
+    padding: 20px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    gap: 20px;
+}
+
+.grid-item {
+    border-radius: 20px;
+    background-color: rgb(32, 65, 147);
+    margin: 50px;
+    padding: 50px;
+    text-align: center;
+    box-shadow: black 0px 0px 10px;
+    color: white;
+}
+
+label {
+    font-size: 20px;
+    justify-content: left;
+    font-family: 'serif';
+    color: white;
+}
+
+.form-control {
+    margin-bottom: 10px;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.form-control:focus {
+    border-color: #004c99;
+    box-shadow: 0 0 0 0.2rem rgba(0, 76, 153, 0.25);
+}
+
+.btn-primary {
+    background-color: #004c99;
+    border-color: #004c99;
+    width: 100%;
+}
+
+.btn-primary:hover {
+    background-color: #003d7a;
+    border-color: #003d7a;
+}
+
+iframe {
+    border-radius: 10px;
+    width: 100% !important;
+    max-width: 600px;
+}
+
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .grid-item {
+        margin: 20px;
+        padding: 30px;
+    }
+}
